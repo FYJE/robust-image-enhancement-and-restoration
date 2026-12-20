@@ -1,0 +1,57 @@
+{
+  "selected_order": "gamma_then_gaussian",
+  "criterion": "highest mean SSIM on development Gaussian and salt-and-pepper cases",
+  "development_means": {
+    "median_then_stretch": {
+      "mse": 1415.9517181396484,
+      "psnr_db": 16.672541843869507,
+      "ssim": 0.6929186680819198,
+      "runtime_seconds": 0.004872734993114136
+    },
+    "stretch_then_median": {
+      "mse": 1411.0808349609374,
+      "psnr_db": 16.687204910069344,
+      "ssim": 0.692154644235152,
+      "runtime_seconds": 0.0048350600060075525
+    },
+    "gamma_then_gaussian": {
+      "mse": 1088.8130630493165,
+      "psnr_db": 17.8253751856046,
+      "ssim": 0.7528825065404281,
+      "runtime_seconds": 0.006458882501465269
+    }
+  },
+  "parameters": {
+    "median_kernel": 3,
+    "contrast_stretch": true,
+    "gamma": 0.8,
+    "gaussian_kernel": 3,
+    "sigma": 1.0
+  },
+  "heldout_sources_used_for_selection": false,
+  "dataset": "NIST SD6 clean-reference subset",
+  "development_source_ids": [
+    "r0000_05",
+    "r0001_02",
+    "r0010_03",
+    "r0013_04",
+    "r0014_05",
+    "r0015_00",
+    "r0026_05",
+    "r0028_00",
+    "r0030_04",
+    "r0032_04",
+    "r0036_02",
+    "r0053_01",
+    "r0062_05",
+    "r0064_04",
+    "r0070_00",
+    "r0071_05",
+    "r0073_02",
+    "r0075_05",
+    "r0079_00",
+    "r0086_04"
+  ],
+  "test_source_ids": [],
+  "selection_completed_before_test": true
+}

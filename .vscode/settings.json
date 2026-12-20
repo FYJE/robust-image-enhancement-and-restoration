@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/../robust_image_enhancement_venv/bin/python",
+  "python.terminal.activateEnvironment": true
+}

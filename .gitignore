@@ -1,0 +1,15 @@
+.venv/
+.venv-win/
+__pycache__/
+*.py[cod]
+dataset/funsd_source/
+dataset/funsd_import/
+report/rendered/
+
+# Full data and generated image outputs are intentionally omitted from the
+# lightweight GitHub submission package.  Manifests and result figures remain tracked.
+dataset/original/
+dataset/clean_reference/original/
+dataset/clean_reference/degraded/
+results/intermediate/
+results/final/
